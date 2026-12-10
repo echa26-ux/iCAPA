@@ -1,0 +1,10 @@
+{
+  "description": "Streamline corrective and preventive actions for organizations by tracking issues, implementing solutions, and ensuring compliance for continuous improvement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
